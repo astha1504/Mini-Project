@@ -1,0 +1,108 @@
+/* Reset & Base */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  background: #f4f6f9;
+  color: #111827;
+}
+
+/* Layout Wrapper */
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ensure full height */
+}
+
+/* Top Navbar */
+.top-navbar {
+  background: #0f172a;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 2rem;
+  align-items: center;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.gov-logo {
+  width: 50px;
+  height: auto;
+}
+
+.ministry-title h1 {
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.ministry-title p {
+  font-size: 0.8rem;
+  margin: 0;
+  color: #e5e7eb;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.search-bar {
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.375rem;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+.officer-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Secondary Menu */
+.main-nav {
+  display: flex;
+  background: #1e293b;
+  padding: 0.5rem 2rem;
+  gap: 1.5rem;
+  overflow-x: auto; /* keeps it responsive */
+}
+
+.main-nav .nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.main-nav .nav-link:hover {
+  background: #334155;
+}
+
+/* Main Content Area */
+.app-main {
+  flex: 1; /* take remaining height */
+  padding: 2rem;
+  overflow-y: auto; /* scroll if needed */
+  background: #f9fafb;
+}
+
+/* Utility for error page */
+.not-found {
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 2rem;
+  color: #ef4444;
+}
